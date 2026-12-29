@@ -89,3 +89,9 @@ api/internal/server/cli_bridge_dist/**
 /brag-output/
 frontend/tmp/
 .DS_Store
+
+# Local working documents (reviews, notes); never committed.
+/.claude/docs/
+
+# Working briefs for the highlights feature; kept local.
+/docs/briefs/
